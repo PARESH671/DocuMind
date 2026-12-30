@@ -10,3 +10,14 @@ __pycache__/
 
 # macOS system files
 .DS_Store
+
+# Separate git repos (each has its own history)
+docs/
+documind-auth/
+documind-core/
+documind-web/
+
+# Local secrets and backups
+.env.*
+!.env.example
+backups/
